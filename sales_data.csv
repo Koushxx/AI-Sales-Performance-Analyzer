@@ -1,0 +1,11 @@
+Order_ID,Product,Category,Region,Date,Units_Sold,Unit_Price,Revenue
+1001,Laptop,Electronics,North,2024-01-10,5,800,4000
+1002,Phone,Electronics,South,2024-01-11,8,500,4000
+1003,Tablet,Electronics,West,2024-01-15,6,300,1800
+1004,Headphones,Accessories,East,2024-02-01,10,50,500
+1005,Laptop,Electronics,North,2024-02-05,3,800,2400
+1006,Phone,Electronics,West,2024-02-10,7,500,3500
+1007,Tablet,Electronics,South,2024-03-01,4,300,1200
+1008,Headphones,Accessories,North,2024-03-05,12,50,600
+1009,Laptop,Electronics,East,2024-03-10,2,800,1600
+1010,Phone,Electronics,North,2024-03-12,9,500,4500
